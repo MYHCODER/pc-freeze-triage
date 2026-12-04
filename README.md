@@ -1,4 +1,6 @@
-# PC Freeze Triage v1.1
+# PC Freeze Triage
+
+[![Source checks](https://github.com/MYHCODER/pc-freeze-triage/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/MYHCODER/pc-freeze-triage/actions/workflows/checks.yml) · [Releases](https://github.com/MYHCODER/pc-freeze-triage/releases) · [MIT License](LICENSE)
 
 A local Windows diagnostic utility that gathers evidence about freezes, crashes, hardware warnings and Chrome activity. It does not repair Windows or send reports anywhere.
 
@@ -21,6 +23,8 @@ Missing data or zero errors cannot prove hardware health. No repair commands are
 
 See `README.txt` for the original v1.1 changelog and limitations. GitHub Actions checks syntax with Windows PowerShell. Runtime checks require Windows event logs, Chrome, and Windows storage cmdlets as applicable.
 
-## Development and license
+## Contributing and license
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). This project’s source and bundled assets are available under the [MIT License](LICENSE). No affiliation with Apple, Google, Microsoft, or other vendors is implied.
+See the [contribution guide](CONTRIBUTING.md) for development and the [security policy](SECURITY.md) for private reporting.
+
+Created by [MYHCODER](https://github.com/MYHCODER). Source and bundled assets are available under the [MIT License](LICENSE).
